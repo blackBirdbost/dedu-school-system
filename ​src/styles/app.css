@@ -36,6 +36,10 @@ body {
   -webkit-text-size-adjust: 100%;
 }
 
+.hidden {
+  display: none !important;
+}
+
 .app-shell {
   min-height: 100dvh;
   display: flex;
@@ -152,6 +156,55 @@ body {
   font-size: 0.94rem;
 }
 
+.stack-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.field-label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+.input-field {
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  font-size: 0.96rem;
+  background: #ffffff;
+  color: var(--ink-primary);
+}
+
+.photo-preview-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border-radius: var(--radius-md);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-hairline);
+}
+
+.photo-preview-img {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-hairline);
+}
+
+.photo-meta {
+  font-size: 0.82rem;
+  color: var(--ink-secondary);
+  word-break: break-word;
+}
+
 .action-row {
   display: flex;
   flex-wrap: wrap;
@@ -161,22 +214,27 @@ body {
 .btn {
   min-height: 44px;
   min-width: 44px;
-  padding: 10px 18px;
+  padding: 10px 16px;
   border: 0;
   border-radius: var(--radius-md);
-  font-size: 0.95rem;
+  font-size: 0.92rem;
   font-weight: 700;
   cursor: pointer;
-  transition: transform 0.12s ease, opacity 0.15s ease;
-}
-
-.btn:active {
-  transform: scale(0.98);
 }
 
 .btn-primary {
   background: var(--brand-primary);
   color: #ffffff;
+}
+
+.btn-secondary {
+  background: var(--bg-subtle);
+  color: var(--ink-primary);
+}
+
+.btn-accent {
+  background: var(--brand-accent);
+  color: #111827;
 }
 
 .diag-box {
@@ -188,32 +246,6 @@ body {
   color: var(--ink-primary);
   font-size: 0.86rem;
   word-break: break-word;
-}
-
-.card-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 12px;
-}
-
-.info-card {
-  background: var(--bg-surface);
-  border: 1px solid var(--border-hairline);
-  border-radius: var(--radius-md);
-  padding: 16px;
-  box-shadow: var(--shadow-card);
-}
-
-.info-card h3 {
-  margin: 0 0 6px;
-  font-size: 1rem;
-  color: var(--brand-primary);
-}
-
-.info-card p {
-  margin: 0;
-  font-size: 0.88rem;
-  color: var(--ink-secondary);
 }
 
 .bottom-nav {
@@ -246,10 +278,3 @@ body {
   background: var(--bg-subtle);
   color: var(--brand-primary);
 }
-
-@media (min-width: 700px) {
-  .card-grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
-}
-
